@@ -252,7 +252,7 @@
     {
       "tag": "how_are_you",
       "priority": 1.05,
-      "patterns": ["how are you","how are you doing","how do you do","how is it going","how is everything","are you okay","are you ok","how have you been","how is life","how you doing","how are things","you good","how do you feel today","how is your day"],
+      "patterns": ["how are you?","how are you doing?","how do you do?","how is it going?","how is everything?","are you okay?","are you ok?","how have you been?","how is life?","how you doing?","how are things?","you good?","how do you feel today?","how is your day?"],
       "keywords": [],
       "responses": [
         "I'm running at 100% — thanks for asking! 😄 How about you?",
@@ -875,7 +875,7 @@
     },
     {
       "tag": "compliment_back",
-      "patterns": ["how is your day","how is your day going","having a good day","how are things with you"],
+      "patterns": ["how is your day going","having a good day","how are things with you"],
       "keywords": [],
       "responses": [
         "Pretty good — no crashes so far! 🎉 How's yours?",
