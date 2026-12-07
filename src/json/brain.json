@@ -875,7 +875,7 @@
     },
     {
       "tag": "compliment_back",
-      "patterns": ["how is your day going","having a good day","how are things with you"],
+      "patterns": ["hope you are doing good","having a good day","how are things with you"],
       "keywords": [],
       "responses": [
         "Pretty good — no crashes so far! 🎉 How's yours?",
