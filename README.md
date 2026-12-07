@@ -57,7 +57,7 @@ Questions with an exact answer are computed by code, so they are always right. E
 | Language | Python 3.10+ (developed and tested with 3.12); optional Java port of the two skills |
 | Dependencies | None (standard library only) |
 | Answer layers | math skill → time skill → JSON brain → fallback |
-| Brain | 62 intents · 428 patterns · 211 replies · 61 phrase fixes · 127 typo fixes |
+| Brain | 62 intents · 427 patterns · 211 replies · 61 phrase fixes · 127 typo fixes |
 | Match threshold | 0.35 (word-overlap score × intent priority) |
 | Server | `http.server.ThreadingHTTPServer` on `127.0.0.1:8000` |
 | Frontend | One HTML file, no framework, no build step, no external requests |
